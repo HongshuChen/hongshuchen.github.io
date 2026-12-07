@@ -1,6 +1,9 @@
 # "Academic Service" list on the homepage (hide it with `academic_service: false` in _pages/about.md).
 # Each item renders as "<role>: <venues joined by commas>".
+# Keep "etc." as the last venue; add new venues just before it.
 - role: Journal Reviewer
   venues:
     - "IEEE Transactions on Industrial Informatics (TII)"
-    - "IEEE Internet of Things Journal (IoT-J)."
+    - "IEEE Internet of Things Journal (IoT-J)"
+    - "IEEE Sensors Journal (JSEN)"
+    - "etc."
